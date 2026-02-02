@@ -1,0 +1,9 @@
+{
+  "name": "product-to-tasks-plugin",
+  "version": "1.0.0",
+  "description": "Transforms a product idea (markdown document) into complete technical documentation and phased implementation tasks: brainstorming, PRD, architecture, frontend design, and task roadmap.",
+  "author": {
+    "name": "Pedro"
+  },
+  "keywords": ["product", "prd", "architecture", "tasks", "planning", "frontend", "documentation"]
+}
